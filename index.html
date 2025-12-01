@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Drysdale & Co Advent Calendar 2025</title>
+<style>
+  :root {
+    --drysdale-navy: #002355;
+    --drysdale-panel: #e9f0f7;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: radial-gradient(circle at top left, #004d99, #00142c);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .container {
+    background: var(--drysdale-panel);
+    padding: 30px 35px 35px;
+    border-radius: 28px;
+    width: 90%;
+    max-width: 1000px;
+    border: 3px solid var(--drysdale-navy);
+    box-shadow: 0 14px 35px rgba(0,0,0,0.35);
+  }
+
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+  }
+
+  .brand-logo {
+    width: 110px;
+    height: 70px;
+    object-fit: contain;
+    background: #ffffff;
+    border-radius: 12px;
+    border: 1px solid #ccc;
+    padding: 4px 6px;
+  }
+
+  h1 {
+    margin: 0;
+    color: var(--drysdale-navy);
+    font-size: 30px;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 14px;
+  }
+
+  .door {
+    background: var(--drysdale-navy);
+    color: #ffffff;
+    padding: 18px 0;
+    font-size: 20px;
+    border-radius: 14px;
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    align-items: center;
+    justify-content: center;
+    transition: 0.15s ease;
+  }
+
+  .door span:last-child {
+    font-weight: bold;
+  }
+
+  .door:hover {
+    background: #0142a8;
+    transform: translateY(-3px);
+  }
+
+  @media (max-width: 700px) {
+    .grid {
+      grid-template-columns: repeat(4, 1fr);
+    }
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+  <header>
+    <img src="drysdale-logo.png" class="brand-logo" alt="Drysdale & Co">
+    <h1>Advent Calendar 2025</h1>
+  </header>
+
+  <div class="grid">
+    <!-- Each door opens a PDF in /pdfs/ -->
+    <a class="door" href="/pdfs/day1.pdf" target="_blank"><span>🎄</span><span>1</span></a>
+    <a class="door" href="/pdfs/day2.pdf" target="_blank"><span>🎁</span><span>2</span></a>
+    <a class="door" href="/pdfs/day3.pdf" target="_blank"><span>⭐</span><span>3</span></a>
+    <a class="door" href="/pdfs/day4.pdf" target="_blank"><span>❄️</span><span>4</span></a>
+    <a class="door" href="/pdfs/day5.pdf" target="_blank"><span>⛄</span><span>5</span></a>
+    <a class="door" href="/pdfs/day6.pdf" target="_blank"><span>🦌</span><span>6</span></a>
+
+    <a class="door" href="/pdfs/day7.pdf" target="_blank"><span>🔔</span><span>7</span></a>
+    <a class="door" href="/pdfs/day8.pdf" target="_blank"><span>🕯️</span><span>8</span></a>
+    <a class="door" href="/pdfs/day9.pdf" target="_blank"><span>🍪</span><span>9</span></a>
+    <a class="door" href="/pdfs/day10.pdf" target="_blank"><span>🧦</span><span>10</span></a>
+    <a class="door" href="/pdfs/day11.pdf" target="_blank"><span>🎅</span><span>11</span></a>
+    <a class="door" href="/pdfs/day12.pdf" target="_blank"><span>🤶</span><span>12</span></a>
+
+    <a class="door" href="/pdfs/day13.pdf" target="_blank"><span>🌟</span><span>13</span></a>
+    <a class="door" href="/pdfs/day14.pdf" target="_blank"><span>🧸</span><span>14</span></a>
+    <a class="door" href="/pdfs/day15.pdf" target="_blank"><span>🧣</span><span>15</span></a>
+    <a class="door" href="/pdfs/day16.pdf" target="_blank"><span>🧤</span><span>16</span></a>
+    <a class="door" href="/pdfs/day17.pdf" target="_blank"><span>⛪</span><span>17</span></a>
+    <a class="door" href="/pdfs/day18.pdf" target="_blank"><span>🕊️</span><span>18</span></a>
+
+    <a class="door" href="/pdfs/day19.pdf" target="_blank"><span>🍷</span><span>19</span></a>
+    <a class="door" href="/pdfs/day20.pdf" target="_blank"><span>🥂</span><span>20</span></a>
+    <a class="door" href="/pdfs/day21.pdf" target="_blank"><span>🎼</span><span>21</span></a>
+    <a class="door" href="/pdfs/day22.pdf" target="_blank"><span>🎀</span><span>22</span></a>
+    <a class="door" href="/pdfs/day23.pdf" target="_blank"><span>🪅</span><span>23</span></a>
+    <a class="door" href="/pdfs/day24.pdf" target="_blank"><span>🎗️</span><span>24</span></a>
+  </div>
+
+</div>
+
+</body>
+</html>
